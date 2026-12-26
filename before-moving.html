@@ -40,7 +40,7 @@
 function kr(n){if(n<1)return '초등 입학 전';if(n<=6)return '초'+n;if(n<=9)return '중'+(n-6);if(n<=12)return '고'+(n-9);return '고등 졸업 이후'}
 function run(){var by=+y.value,bm=+m.value,sy=+s.value,c=bm>=9?by+1:by,g=sy-c-5,k=sy-by-6;
 if(g<1||g>12){o.innerHTML='<p>이 조합은 Grade 1~12 범위를 벗어나요. 유치부·졸업 학년은 학교에 직접 확인해 주세요.</p>';return}
-o.innerHTML='<div><small>Grade 표기 학교</small><b>Grade '+g+'</b></div><div><small>영국식</small><b>Year '+(g+1)+'</b></div><div><small>같은 시기 한국</small><b>'+kr(k)+'</b></div>'+(g+0!==k?'<p class="diff">한국 학년과 다르게 배정될 수 있는 경우예요. 빠지는 단원이 없는지 상담 때 같이 봐요.</p>':'<p class="same">한국 학년과 같은 학년이에요.</p>')}
+o.innerHTML='<div><small>Grade 학교</small><b>Grade '+g+'</b></div><div><small>영국식</small><b>Year '+(g+1)+'</b></div><div><small>같은 시기 한국</small><b>'+kr(k)+'</b></div>'+(g+0!==k?'<p class="diff">한국 학년과 다르게 배정될 수 있는 경우예요. 빠지는 단원이 없는지 상담 때 같이 봐요.</p>':'<p class="same">한국 학년과 같은 학년이에요.</p>')}
 [y,m,s].forEach(function(e){e.addEventListener('change',run)});run();})();</script></div></section>
 
 <section class="x-blk"><div class="wrap"><div class="x-sh"><span>HOW WE PREPARE</span><h2>준비 순서 (예시)</h2><p>남은 기간과 학년, 학교에 따라 순서와 기간은 달라져요. 무료 테스트 뒤 아이에게 맞춘 순서를 글로 보내 드려요.</p></div>

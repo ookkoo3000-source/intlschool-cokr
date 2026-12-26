@@ -373,7 +373,7 @@ footer.site .fbot{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;fon
 .x-calc label{font-size:13px;font-weight:700;color:#4a3d42;display:grid;gap:6px}.x-calc select{font:inherit;font-size:15px;padding:11px 12px;border:1.5px solid #eadfe3;border-radius:12px;background:#fff}
 .x-calc .out{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.x-calc .out>div{background:#fff;border-radius:14px;padding:14px;border:1px solid #eadfe3}
 .x-calc .out small{font-size:12px;color:#6b5e63;font-weight:700}.x-calc .out b{display:block;font-size:22px;margin-top:4px;color:#8c1d40}
-.x-calc .out p{grid-column:1/-1;margin:0;font-size:13.5px;border-radius:12px;padding:10px 12px}.x-calc .diff{background:#fbf4e6;color:#7a5410}.x-calc .same{background:#eef6ef;color:#2c6b3a}
+.x-calc .out p{grid-column:1/-1;margin:0;font-size:13.5px;border-radius:12px;padding:10px 12px}.x-calc .diff{background:#fbf4e6;color:#7a5410}.x-calc .same{background:#eef6ef;color:#2c6b3a}@media(max-width:600px){.x-calc .out>div{padding:12px 10px}.x-calc .out b{font-size:19px;white-space:nowrap}}
 .x-bics{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}.x-bics>div{background:#fbf8f6;border-radius:16px;padding:18px}.x-bics .hi{background:#2a0b16;color:#f2e6ea}
 .x-bics small{font-size:12.5px;font-weight:700;color:#8c1d40}.x-bics .hi small{color:#f5dda6}.x-bics b{display:block;font-size:28px;margin:4px 0 6px}.x-bics p{margin:0;font-size:13.5px;line-height:1.55;color:inherit;opacity:.85}
 .x-hard{list-style:none;margin:0;padding:0;display:grid;gap:8px}.x-hard li{background:#fff;border:1px solid #eadfe3;border-radius:12px;padding:12px 14px;font-size:14px;color:#4a3d42;line-height:1.5}.x-hard b{display:block;color:#1d1418;font-size:15px}
